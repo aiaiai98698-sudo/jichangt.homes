@@ -1,0 +1,32 @@
+[
+  {
+    "id": "VLESS",
+    "name": "VLESS",
+    "summary": "Xray/sing-box生态现代轻量无额外冗余加密协议，常与TLS或Reality搭配。"
+  },
+  {
+    "id": "Trojan",
+    "name": "Trojan",
+    "summary": "模仿标准HTTPS/TLS流量握手的代理协议。"
+  },
+  {
+    "id": "Shadowsocks",
+    "name": "Shadowsocks (SS)",
+    "summary": "经典AEAD流加密代理协议，广泛兼容各类旧版与新版客户端及测速工具。"
+  },
+  {
+    "id": "Hysteria 2",
+    "name": "Hysteria 2",
+    "summary": "基于QUIC的拥塞控制优化协议，面向高丢包跨网环境。"
+  },
+  {
+    "id": "VMess",
+    "name": "VMess",
+    "summary": "早期V2Ray核心加密协议，对本地系统时间同步有严格要求。"
+  },
+  {
+    "id": "AnyTLS",
+    "name": "AnyTLS",
+    "summary": "部分机场（如光速云部分电信节点测试记录中可见）部署的新兴TLS传输协议。"
+  }
+]

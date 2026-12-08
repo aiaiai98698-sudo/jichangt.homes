@@ -1,0 +1,12 @@
+sourceUrl,targetUrl,anchorText,relationship
+/recommend/,/reviews/guangsuyun/,光速云旗舰深度评测,推荐支柱 -> 核心品牌评测
+/recommend/stable/,/observatory/,Signal Observatory 性能观测中心,稳定专题 -> 性能观测
+/reviews/guangsuyun/,/routes/iepl/,IEPL 专线技术研究,品牌评测 -> 线路研究
+/routes/iepl/,/academy/what-is-iepl/,什么是 IEPL 专线,线路专题 -> 基础技术知识
+/observatory/,/methodology/performance/,网络性能测试方法论,观测记录 -> 测量方法
+/observatory/guangsuyun/,/evidence/,事实与原始证据中心,性能记录 -> 原始证据
+/clients/clash-verge-rev/,/academy/mihomo-and-clash/,Mihomo 与 Clash 内核演进,客户端百科 -> 内核知识
+/academy/node-timeout/,/academy/dns-configuration/,DNS 配置对代理连接的影响,故障诊断 -> 网络原理
+/intel/,/brands/yuzoucloud/,历史档案品牌检索,风险情报 -> 历史品牌档案
+/pricing/,/tools/,预算与单位流量成本计算器,套餐价格 -> 消费决策工具
+/compare/guangsuyun-vs-twilight/,/reviews/twilight/,暮光加速独立评测,横向比较 -> 完整评测

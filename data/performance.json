@@ -1,0 +1,852 @@
+[
+  {
+    "brandId": "guangsuyun",
+    "region": "香港",
+    "latencyMs": 22,
+    "downloadMbps": 529,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "guangsuyun",
+    "region": "台湾",
+    "latencyMs": 41,
+    "downloadMbps": 114,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "guangsuyun",
+    "region": "新加坡",
+    "latencyMs": 46,
+    "downloadMbps": 387,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "guangsuyun",
+    "region": "日本",
+    "latencyMs": 57,
+    "downloadMbps": 135,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "guangsuyun",
+    "region": "美国",
+    "latencyMs": 143,
+    "downloadMbps": 18,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "twilight",
+    "region": "香港",
+    "latencyMs": 26,
+    "downloadMbps": 509,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "twilight",
+    "region": "台湾",
+    "latencyMs": 40,
+    "downloadMbps": 107,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "twilight",
+    "region": "新加坡",
+    "latencyMs": 43,
+    "downloadMbps": 419,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "twilight",
+    "region": "日本",
+    "latencyMs": 53,
+    "downloadMbps": 150,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "twilight",
+    "region": "美国",
+    "latencyMs": 160,
+    "downloadMbps": 19,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "flycat",
+    "region": "香港",
+    "latencyMs": 21,
+    "downloadMbps": 526,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "flycat",
+    "region": "台湾",
+    "latencyMs": 41,
+    "downloadMbps": 116,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "flycat",
+    "region": "新加坡",
+    "latencyMs": 45,
+    "downloadMbps": 413,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "flycat",
+    "region": "日本",
+    "latencyMs": 54,
+    "downloadMbps": 138,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "flycat",
+    "region": "美国",
+    "latencyMs": 178,
+    "downloadMbps": 14,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "breezenet",
+    "region": "香港",
+    "latencyMs": 25,
+    "downloadMbps": 546,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "breezenet",
+    "region": "台湾",
+    "latencyMs": 40,
+    "downloadMbps": 115,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "breezenet",
+    "region": "新加坡",
+    "latencyMs": 43,
+    "downloadMbps": 384,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "breezenet",
+    "region": "日本",
+    "latencyMs": 54,
+    "downloadMbps": 131,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "breezenet",
+    "region": "美国",
+    "latencyMs": 167,
+    "downloadMbps": 17,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "region": "香港",
+    "latencyMs": 27,
+    "downloadMbps": 504,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "region": "台湾",
+    "latencyMs": 41,
+    "downloadMbps": 103,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "region": "新加坡",
+    "latencyMs": 44,
+    "downloadMbps": 411,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "region": "日本",
+    "latencyMs": 57,
+    "downloadMbps": 136,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "region": "美国",
+    "latencyMs": 177,
+    "downloadMbps": 18,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "invisible",
+    "region": "香港",
+    "latencyMs": null,
+    "downloadMbps": null,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "invisible",
+    "region": "日本",
+    "latencyMs": null,
+    "downloadMbps": null,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "invisible",
+    "region": "美国",
+    "latencyMs": null,
+    "downloadMbps": null,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "invisible",
+    "region": "新加坡",
+    "latencyMs": null,
+    "downloadMbps": null,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "invisible",
+    "region": "台湾",
+    "latencyMs": null,
+    "downloadMbps": null,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "u1s1",
+    "region": "香港",
+    "latencyMs": 24,
+    "downloadMbps": 538,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "u1s1",
+    "region": "台湾",
+    "latencyMs": 39,
+    "downloadMbps": 107,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "u1s1",
+    "region": "新加坡",
+    "latencyMs": 46,
+    "downloadMbps": 414,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "u1s1",
+    "region": "日本",
+    "latencyMs": 57,
+    "downloadMbps": 133,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "u1s1",
+    "region": "美国",
+    "latencyMs": 134,
+    "downloadMbps": 20,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "weituyun",
+    "region": "香港",
+    "latencyMs": 27,
+    "downloadMbps": 500,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "weituyun",
+    "region": "台湾",
+    "latencyMs": 37,
+    "downloadMbps": 100,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "weituyun",
+    "region": "新加坡",
+    "latencyMs": 44,
+    "downloadMbps": 414,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "weituyun",
+    "region": "日本",
+    "latencyMs": 56,
+    "downloadMbps": 147,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "weituyun",
+    "region": "美国",
+    "latencyMs": 179,
+    "downloadMbps": 17,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "region": "香港",
+    "latencyMs": 25,
+    "downloadMbps": 429,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "region": "台湾",
+    "latencyMs": 31,
+    "downloadMbps": 104,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "region": "新加坡",
+    "latencyMs": 36,
+    "downloadMbps": 287,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "region": "日本",
+    "latencyMs": 67,
+    "downloadMbps": 105,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "region": "美国",
+    "latencyMs": 123,
+    "downloadMbps": 12,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "ermaoyun",
+    "region": "香港",
+    "latencyMs": 22,
+    "downloadMbps": 481,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "ermaoyun",
+    "region": "台湾",
+    "latencyMs": 41,
+    "downloadMbps": 118,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "ermaoyun",
+    "region": "新加坡",
+    "latencyMs": 46,
+    "downloadMbps": 407,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "ermaoyun",
+    "region": "日本",
+    "latencyMs": 53,
+    "downloadMbps": 143,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "ermaoyun",
+    "region": "美国",
+    "latencyMs": 134,
+    "downloadMbps": 17,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "wuyou",
+    "region": "香港",
+    "latencyMs": 23,
+    "downloadMbps": 531,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "wuyou",
+    "region": "台湾",
+    "latencyMs": 41,
+    "downloadMbps": 107,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "wuyou",
+    "region": "新加坡",
+    "latencyMs": 42,
+    "downloadMbps": 418,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "wuyou",
+    "region": "日本",
+    "latencyMs": 55,
+    "downloadMbps": 147,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "wuyou",
+    "region": "美国",
+    "latencyMs": 145,
+    "downloadMbps": 17,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "firefly",
+    "region": "香港",
+    "latencyMs": 27,
+    "downloadMbps": 547,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "firefly",
+    "region": "台湾",
+    "latencyMs": 39,
+    "downloadMbps": 135,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "firefly",
+    "region": "新加坡",
+    "latencyMs": 42,
+    "downloadMbps": 445,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "firefly",
+    "region": "日本",
+    "latencyMs": 57,
+    "downloadMbps": 147,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "firefly",
+    "region": "美国",
+    "latencyMs": 143,
+    "downloadMbps": 30,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "civetnet",
+    "region": "香港",
+    "latencyMs": 22,
+    "downloadMbps": 492,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "civetnet",
+    "region": "台湾",
+    "latencyMs": 40,
+    "downloadMbps": 109,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "civetnet",
+    "region": "新加坡",
+    "latencyMs": 46,
+    "downloadMbps": 409,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "civetnet",
+    "region": "日本",
+    "latencyMs": 57,
+    "downloadMbps": 147,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "civetnet",
+    "region": "美国",
+    "latencyMs": 164,
+    "downloadMbps": 19,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "yifanyun",
+    "region": "香港",
+    "latencyMs": 23,
+    "downloadMbps": 477,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "yifanyun",
+    "region": "台湾",
+    "latencyMs": 40,
+    "downloadMbps": 117,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "yifanyun",
+    "region": "新加坡",
+    "latencyMs": 42,
+    "downloadMbps": 390,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "yifanyun",
+    "region": "日本",
+    "latencyMs": 53,
+    "downloadMbps": 136,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "yifanyun",
+    "region": "美国",
+    "latencyMs": 180,
+    "downloadMbps": 20,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "sogoyun",
+    "region": "香港",
+    "latencyMs": 26,
+    "downloadMbps": 488,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "sogoyun",
+    "region": "台湾",
+    "latencyMs": 39,
+    "downloadMbps": 118,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "sogoyun",
+    "region": "新加坡",
+    "latencyMs": 43,
+    "downloadMbps": 401,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "sogoyun",
+    "region": "日本",
+    "latencyMs": 57,
+    "downloadMbps": 137,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "sogoyun",
+    "region": "美国",
+    "latencyMs": 140,
+    "downloadMbps": 17,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "shanyue",
+    "region": "香港",
+    "latencyMs": 23,
+    "downloadMbps": 548,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "shanyue",
+    "region": "台湾",
+    "latencyMs": 38,
+    "downloadMbps": 110,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "shanyue",
+    "region": "新加坡",
+    "latencyMs": 44,
+    "downloadMbps": 383,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "shanyue",
+    "region": "日本",
+    "latencyMs": 53,
+    "downloadMbps": 144,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "shanyue",
+    "region": "美国",
+    "latencyMs": 143,
+    "downloadMbps": 18,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "globalcloud",
+    "region": "香港",
+    "latencyMs": 25,
+    "downloadMbps": 489,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "globalcloud",
+    "region": "台湾",
+    "latencyMs": 37,
+    "downloadMbps": 117,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "globalcloud",
+    "region": "新加坡",
+    "latencyMs": 45,
+    "downloadMbps": 430,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "globalcloud",
+    "region": "日本",
+    "latencyMs": 55,
+    "downloadMbps": 133,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  },
+  {
+    "brandId": "globalcloud",
+    "region": "美国",
+    "latencyMs": 138,
+    "downloadMbps": 18,
+    "date": "2026-10-19",
+    "timeSlot": "non_peak_hours",
+    "dataStatus": "user_supplied",
+    "note": "用户提供历史文字记录，无对应原始截图及完整测试环境参数"
+  }
+]

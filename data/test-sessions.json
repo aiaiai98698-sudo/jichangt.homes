@@ -1,0 +1,65 @@
+[
+  {
+    "batchId": "batch-2026-08-11",
+    "title": "16 机场节点测速实测资料包（2026-08-11）",
+    "date": "2026-08-11",
+    "timezone": "Asia/Shanghai",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "toolSummary": "MAI-TEST-BOT 2.0.0-dev（珠海联通 5Gbps 32线程）及主端 4.3.3/喵速 4.7.0（珠海联通 9Gbps）",
+    "count": 16,
+    "sourceArchiveSha256": "22BBBCDF4AE9F2D82DADAD9EFCBB55DBFEE6681720B0032EB31BB92C66F0D9D4",
+    "limitations": [
+      "single-day snapshot",
+      "brands tested at different times",
+      "not a controlled cross-brand ranking",
+      "does not test AI or streaming unlock",
+      "does not prove long-term stability",
+      "raw machine-readable measurements were not included"
+    ]
+  },
+  {
+    "batchId": "batch-2026-07-18-19",
+    "title": "7 月补充实测与晚高峰解锁批次（2026-07-18/19）",
+    "date": "2026-07-18 ~ 2026-07-19",
+    "timezone": "Asia/Shanghai",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "toolSummary": "主端 4.3.3 (696) / 喵速 4.7.0（珠海联通 9Gbps 32线程）",
+    "count": 3,
+    "limitations": [
+      "含无忧链接 2026-07-18 21:40/21:47 CST 晚高峰样本与微风 2026-07-19 18:38 CST 样本",
+      "仅代表当次珠海联通单后端状态"
+    ]
+  },
+  {
+    "batchId": "guangsuyun-miaoko-2026-08-19",
+    "title": "光速云 MiaoKo 三网与 70 节点流媒体/速度补充档案",
+    "date": "文件时间 2026-08-19（图内未打印日期）",
+    "timezone": "Asia/Shanghai",
+    "dataStatus": "user_supplied",
+    "reviewStatus": "review-required",
+    "toolSummary": "MiaoKo / 喵速（长沙电信 2Gbps、广西移动 2Gbps、河北联通 2Gbps、珠海联通 9Gbps）",
+    "count": 5,
+    "limitations": [
+      "截图未打印具体测试时间戳",
+      "不可据此推定为晚高峰表现",
+      "完整保留香港仅APP、新加坡/台湾YT送中及美国02故障样本"
+    ]
+  },
+  {
+    "batchId": "text-records-2026-10-19",
+    "title": "2026-10-19 非晚高峰多地区文字测速记录",
+    "date": "2026-10-19",
+    "timezone": "Asia/Shanghai",
+    "dataStatus": "user_supplied",
+    "reviewStatus": "review-required",
+    "toolSummary": "用户整理五地区（香港/台湾/新加坡/日本/美国）文字汇总表",
+    "count": 12,
+    "limitations": [
+      "原文明确标注非晚高峰",
+      "未附原始测试截图、客户端版本与运营商环境参数",
+      "不作为跨品牌性能排行榜依据"
+    ]
+  }
+]

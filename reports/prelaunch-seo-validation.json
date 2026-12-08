@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-12-08",
+  "domain": "https://jichangt.homes",
+  "framework": "VitePress 1.6.3",
+  "indexable": true,
+  "counts": {
+    "htmlFiles": 259,
+    "non404Pages": 258,
+    "sitemapUrls": 258,
+    "totalSourceCjk": 1033511,
+    "totalRenderedCjk": 1183125,
+    "totalExternalLinks": 426,
+    "nestedAnchorCount": 0,
+    "malformedLinkCount": 0,
+    "missingAffiliateRelCount": 0,
+    "orphanRoutesCount": 0,
+    "maxClickDepthFromHome": 2
+  },
+  "robotsTxtPreview": "User-agent: *\nAllow: /\n\nSitemap: https://jichangt.homes/sitemap.xml",
+  "deploymentArtifacts": {
+    "apacheHtaccess": true,
+    "cloudflareHeaders": true,
+    "schemaRasterLogoPng": true,
+    "localPathLeak": false
+  },
+  "verificationHooks": {
+    "google": false,
+    "bing": false,
+    "baidu": false,
+    "shenma": false
+  },
+  "gates": {
+    "A_content_integrity_and_depth": "passed",
+    "B_technical_seo_geo_aeo": "passed",
+    "C_internal_links_and_assets": "passed",
+    "D_deployment_and_platform_readiness": "local_ready"
+  },
+  "blockers": {
+    "S_critical": [],
+    "A_major": [],
+    "B_minor": []
+  },
+  "orphanRoutes": [],
+  "lowInDegreeRoutes": []
+}

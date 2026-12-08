@@ -1,0 +1,151 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--st-bg-canvas);
+  color: var(--st-text-primary);
+  font-family: var(--st-font-sans);
+  font-size: 16px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--st-bg-canvas);
+  color: var(--st-text-body);
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--st-info);
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+
+a:hover {
+  color: var(--st-amber-hover);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--st-amber);
+  outline-offset: 2px;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+img {
+  display: block;
+}
+
+.mono-num {
+  font-family: var(--st-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Markdown Prose Typography */
+.st-prose h1 {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  line-height: 1.24;
+  color: var(--st-deep-ink);
+  margin: 0 0 1rem;
+  letter-spacing: -0.015em;
+  font-weight: 800;
+}
+
+.st-prose h2 {
+  font-size: 1.45rem;
+  line-height: 1.32;
+  color: var(--st-deep-ink);
+  margin: 2.25rem 0 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--st-border);
+  font-weight: 700;
+}
+
+.st-prose h3 {
+  font-size: 1.16rem;
+  line-height: 1.4;
+  color: var(--st-steel-grey);
+  margin: 1.6rem 0 0.6rem;
+  font-weight: 700;
+}
+
+.st-prose p {
+  margin: 0.85rem 0;
+  color: var(--st-text-body);
+}
+
+.st-prose ul,
+.st-prose ol {
+  margin: 0.85rem 0;
+  padding-left: 1.4rem;
+}
+
+.st-prose li {
+  margin: 0.35rem 0;
+}
+
+.st-prose blockquote {
+  margin: 1.25rem 0;
+  padding: 0.85rem 1.15rem;
+  background: var(--st-bg-subtle);
+  border-left: 3px solid var(--st-amber);
+  border-radius: 0 var(--st-radius-sm) var(--st-radius-sm) 0;
+  color: var(--st-steel-grey);
+}
+
+.st-prose table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.94rem;
+  background: var(--st-bg-surface);
+  border: 1px solid var(--st-border);
+  display: block;
+  overflow-x: auto;
+}
+
+.st-prose th,
+.st-prose td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--st-border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.st-prose th {
+  background: var(--st-bg-subtle);
+  color: var(--st-deep-ink);
+  font-weight: 700;
+}
+
+.st-prose code {
+  font-family: var(--st-font-mono);
+  font-size: 0.88em;
+  background: var(--st-bg-subtle);
+  padding: 0.14em 0.4em;
+  border-radius: 3px;
+  color: var(--st-deep-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

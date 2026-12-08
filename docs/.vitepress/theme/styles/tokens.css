@@ -1,0 +1,45 @@
+:root {
+  /* Signal Tower — Architectural Observatory Color System */
+  --st-bg-canvas: #FAFAF7;
+  --st-bg-surface: #FFFFFF;
+  --st-bg-subtle: #EFF0ED;
+  --st-steel-grey: #30373E;
+  --st-amber: #D98B36;
+  --st-amber-hover: #BF7628;
+  --st-amber-soft: rgba(217, 139, 54, 0.12);
+  --st-deep-ink: #17232D;
+  --st-text-primary: #17232D;
+  --st-text-body: #2A333C;
+  --st-text-secondary: #646D74;
+  --st-border: #DDDED9;
+  --st-border-strong: #C5C8C1;
+
+  /* Network Lab Dark Palette */
+  --st-lab-bg: #17232D;
+  --st-lab-surface: #1F2D3A;
+  --st-lab-grid: #30373E;
+  --st-lab-text: #F2F4F2;
+  --st-lab-muted: #9BA5AE;
+
+  /* Status Semantics */
+  --st-ok: #2D7A5E;
+  --st-ok-bg: #EAF4F0;
+  --st-warn: #B86E1D;
+  --st-warn-bg: #FDF4E8;
+  --st-danger: #B34039;
+  --st-danger-bg: #FCECEB;
+  --st-info: #3A5F7D;
+  --st-info-bg: #EDF3F7;
+
+  /* Typography & Radii */
+  --st-font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --st-font-mono: 'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+
+  --st-max-width: 1280px;
+  --st-header-height: 68px;
+  --st-radius-sm: 4px;
+  --st-radius-md: 8px;
+  --st-radius-lg: 12px;
+  --st-shadow-sm: 0 1px 3px rgba(23, 35, 45, 0.05);
+  --st-shadow-md: 0 8px 24px rgba(23, 35, 45, 0.08);
+}

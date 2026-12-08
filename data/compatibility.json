@@ -1,0 +1,332 @@
+[
+  {
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "not_supported_proprietary_only",
+    "shadowrocket": "not_supported_proprietary_only",
+    "v2rayN": "not_supported_proprietary_only",
+    "singBoxClients": "unknown",
+    "note": "品牌资料明确采用专属客户端登录即用，不提供第三方订阅链接。"
+  },
+  {
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "unknown",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "not_supported_proprietary_only",
+    "shadowrocket": "not_supported_proprietary_only",
+    "v2rayN": "not_supported_proprietary_only",
+    "singBoxClients": "unknown",
+    "note": "品牌资料明确采用专属客户端登录即用，不提供第三方订阅链接。"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "weituyun",
+    "brandName": "唯兔云",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "conditional_one_time_only",
+    "shadowrocket": "conditional_one_time_only",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "资料明确注明 Clash 与 Shadowrocket 仅限一次性订阅，同时支持自研客户端。"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "wuyou",
+    "brandName": "无忧链接",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "not_supported_proprietary_only",
+    "shadowrocket": "not_supported_proprietary_only",
+    "v2rayN": "not_supported_proprietary_only",
+    "singBoxClients": "unknown",
+    "note": "品牌资料明确采用专属客户端登录即用，不提供第三方订阅链接。"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "not_supported_proprietary_only",
+    "shadowrocket": "not_supported_proprietary_only",
+    "v2rayN": "not_supported_proprietary_only",
+    "singBoxClients": "unknown",
+    "note": "品牌资料明确采用专属客户端登录即用，不提供第三方订阅链接。"
+  },
+  {
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "not_supported_proprietary_only",
+    "shadowrocket": "not_supported_proprietary_only",
+    "v2rayN": "not_supported_proprietary_only",
+    "singBoxClients": "unknown",
+    "note": "品牌资料明确采用专属客户端登录即用，不提供第三方订阅链接。"
+  },
+  {
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "shanyue",
+    "brandName": "闪跃",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "not_supported_proprietary_only",
+    "shadowrocket": "not_supported_proprietary_only",
+    "v2rayN": "not_supported_proprietary_only",
+    "singBoxClients": "unknown",
+    "note": "品牌资料明确采用专属客户端登录即用，不提供第三方订阅链接。"
+  },
+  {
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "not_supported_proprietary_only",
+    "shadowrocket": "not_supported_proprietary_only",
+    "v2rayN": "not_supported_proprietary_only",
+    "singBoxClients": "unknown",
+    "note": "品牌资料明确采用专属客户端登录即用，不提供第三方订阅链接。"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "unknown",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "proprietaryClient": "supported",
+    "clashVergeRev": "vendor_reported_supported",
+    "shadowrocket": "vendor_reported_supported",
+    "v2rayN": "vendor_reported_supported",
+    "singBoxClients": "conditional_sub_format",
+    "note": "品牌资料记载支持第三方订阅导入，但具体节点新协议兼容性仍以订阅下发格式为准。"
+  },
+  {
+    "brandId": "lingdongyun",
+    "brandName": "灵动云",
+    "proprietaryClient": "not_reported",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  },
+  {
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "singBoxClients": "unknown",
+    "note": "资料未明确当前第三方订阅开放政策，不可默认归入Clash兼容。"
+  }
+]

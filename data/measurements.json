@@ -1,0 +1,164 @@
+[
+  {
+    "id": "m-gsy-ct-hk",
+    "brandId": "guangsuyun",
+    "batchId": "guangsuyun-miaoko-2026-08-19",
+    "isp": "长沙电信 2Gbps",
+    "region": "香港专线",
+    "protocol": "Shadowsocks",
+    "tlsRttRangeMs": [
+      20,
+      31
+    ],
+    "httpsLatencyRangeMs": [
+      81,
+      111
+    ],
+    "avgSpeedRange": "35.35 - 42.57 MB/s",
+    "dataStatus": "user_supplied"
+  },
+  {
+    "id": "m-gsy-cmcc-sg",
+    "brandId": "guangsuyun",
+    "batchId": "guangsuyun-miaoko-2026-08-19",
+    "isp": "广西移动 2Gbps",
+    "region": "新加坡",
+    "protocol": "Shadowsocks",
+    "tlsRttRangeMs": [
+      59,
+      69
+    ],
+    "httpsLatencyRangeMs": [
+      180,
+      206
+    ],
+    "avgSpeedRange": "50.13 - 53.12 MB/s",
+    "dataStatus": "user_supplied"
+  },
+  {
+    "id": "m-gsy-cu-hk",
+    "brandId": "guangsuyun",
+    "batchId": "guangsuyun-miaoko-2026-08-19",
+    "isp": "河北联通 2Gbps",
+    "region": "香港专线",
+    "protocol": "Shadowsocks",
+    "tlsRttRangeMs": [
+      53,
+      102
+    ],
+    "httpsLatencyRangeMs": [
+      210,
+      1347
+    ],
+    "avgSpeedRange": "18.90 - 35.93 MB/s",
+    "dataStatus": "user_supplied"
+  },
+  {
+    "id": "m-gsy-zh-hk",
+    "brandId": "guangsuyun",
+    "batchId": "guangsuyun-miaoko-2026-08-19",
+    "isp": "珠海联通 9Gbps",
+    "region": "香港",
+    "protocol": "VLESS",
+    "tlsRttRangeMs": [
+      108,
+      217
+    ],
+    "httpsLatencyRangeMs": [
+      433,
+      1172
+    ],
+    "avgSpeedRange": "375.35 - 424.21 MB/s",
+    "dataStatus": "user_supplied"
+  },
+  {
+    "id": "m-gsy-zh-us02",
+    "brandId": "guangsuyun",
+    "batchId": "guangsuyun-miaoko-2026-08-19",
+    "isp": "珠海联通 9Gbps",
+    "region": "美国02异常样本",
+    "protocol": "VLESS",
+    "tlsRttRangeMs": [
+      280,
+      280
+    ],
+    "httpsLatencyRangeMs": [
+      1142,
+      1142
+    ],
+    "avgSpeedRange": "1.60 KB/s (异常)",
+    "dataStatus": "user_supplied"
+  },
+  {
+    "id": "m-breeze-zh-hk",
+    "brandId": "breezenet",
+    "batchId": "batch-2026-07-18-19",
+    "isp": "珠海联通 9Gbps",
+    "region": "香港",
+    "protocol": "Vless",
+    "tlsRttRangeMs": [
+      97,
+      211
+    ],
+    "httpsLatencyRangeMs": [
+      490,
+      1172
+    ],
+    "avgSpeedRange": "468.91 - 546.20 MB/s",
+    "dataStatus": "measured"
+  },
+  {
+    "id": "m-breeze-zh-tw02",
+    "brandId": "breezenet",
+    "batchId": "batch-2026-07-18-19",
+    "isp": "珠海联通 9Gbps",
+    "region": "台湾02异常样本",
+    "protocol": "Vless",
+    "tlsRttRangeMs": [
+      213,
+      213
+    ],
+    "httpsLatencyRangeMs": [
+      1453,
+      1453
+    ],
+    "avgSpeedRange": "0.00 B/s (异常)",
+    "dataStatus": "measured"
+  },
+  {
+    "id": "m-wuyou-zh-hk",
+    "brandId": "wuyou",
+    "batchId": "batch-2026-07-18-19",
+    "isp": "珠海联通 9Gbps (21:40晚高峰)",
+    "region": "香港",
+    "protocol": "Vless",
+    "tlsRttRangeMs": [
+      100,
+      130
+    ],
+    "httpsLatencyRangeMs": [
+      494,
+      807
+    ],
+    "avgSpeedRange": "392.62 - 554.59 MB/s",
+    "dataStatus": "measured"
+  },
+  {
+    "id": "m-wuyou-zh-sg02",
+    "brandId": "wuyou",
+    "batchId": "batch-2026-07-18-19",
+    "isp": "珠海联通 9Gbps (21:40晚高峰)",
+    "region": "新加坡SIN-02异常样本",
+    "protocol": "Vless",
+    "tlsRttRangeMs": [
+      123,
+      123
+    ],
+    "httpsLatencyRangeMs": [
+      1631,
+      1631
+    ],
+    "avgSpeedRange": "17.59 KB/s (异常)",
+    "dataStatus": "measured"
+  }
+]

@@ -1,0 +1,167 @@
+/* Badges, Cards, Fixed Plans, CTAs, Tools */
+.st-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: 3px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-family: var(--st-font-mono);
+  border: 1px solid transparent;
+}
+
+.st-badge--measured { background: var(--st-ok-bg); color: var(--st-ok); border-color: rgba(45,122,94,0.25); }
+.st-badge--user_supplied { background: var(--st-info-bg); color: var(--st-info); border-color: rgba(58,95,125,0.25); }
+.st-badge--vendor_reported { background: var(--st-bg-subtle); color: var(--st-steel-grey); border-color: var(--st-border-strong); }
+.st-badge--historical { background: var(--st-warn-bg); color: var(--st-warn); border-color: rgba(184,110,29,0.28); }
+.st-badge--not_tested,
+.st-badge--unknown { background: var(--st-bg-subtle); color: var(--st-text-secondary); border-color: var(--st-border); }
+.st-badge--review { background: var(--st-warn-bg); color: var(--st-warn); border-color: rgba(217,139,54,0.4); }
+
+.st-card {
+  background: var(--st-bg-surface);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius-md);
+  padding: 1.25rem;
+  min-width: 0;
+  max-width: 100%;
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.st-card:hover {
+  border-color: var(--st-amber);
+}
+
+.st-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.st-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.st-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.st-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.58rem 1.1rem;
+  background: var(--st-amber);
+  color: #FFFFFF !important;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: var(--st-radius-sm);
+  border: none;
+  cursor: pointer;
+}
+
+.st-btn-primary:hover {
+  background: var(--st-amber-hover);
+}
+
+.st-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1rem;
+  background: var(--st-bg-surface);
+  color: var(--st-deep-ink) !important;
+  font-weight: 600;
+  font-size: 0.88rem;
+  border: 1px solid var(--st-border-strong);
+  border-radius: var(--st-radius-sm);
+  cursor: pointer;
+}
+
+.st-btn-secondary:hover {
+  border-color: var(--st-amber);
+  color: var(--st-amber-hover) !important;
+}
+
+.st-cta-box {
+  margin: 1.5rem 0;
+  padding: 1.25rem 1.4rem;
+  background: var(--st-bg-surface);
+  border: 1px solid var(--st-border-strong);
+  border-left: 4px solid var(--st-amber);
+  border-radius: var(--st-radius-md);
+}
+
+.st-disclosure-note {
+  font-size: 0.8rem;
+  color: var(--st-text-secondary);
+  margin-top: 0.55rem;
+}
+
+.st-coupon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  font-family: var(--st-font-mono);
+  font-size: 0.84rem;
+  background: var(--st-bg-subtle);
+  border: 1px dashed var(--st-amber);
+  border-radius: var(--st-radius-sm);
+  color: var(--st-deep-ink);
+  cursor: pointer;
+}
+
+.st-tool-panel {
+  background: var(--st-bg-surface);
+  border: 1px solid var(--st-border-strong);
+  border-radius: var(--st-radius-md);
+  padding: 1.35rem;
+  margin: 1.25rem 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.st-tool-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.st-field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--st-steel-grey);
+  margin-bottom: 0.3rem;
+}
+
+.st-field input,
+.st-field select {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--st-border-strong);
+  border-radius: var(--st-radius-sm);
+  background: var(--st-bg-canvas);
+  color: var(--st-deep-ink);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 960px) {
+  .st-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .st-grid-4,
+  .st-grid-3,
+  .st-grid-2 { grid-template-columns: 1fr; }
+}

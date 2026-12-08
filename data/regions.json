@@ -1,0 +1,38 @@
+[
+  {
+    "id": "HK",
+    "name": "香港",
+    "typicalRttRef": "20 - 50 ms (华南参考，依接入变化)",
+    "characteristics": "距离大陆最近，低延迟首选；但部分香港IP受TikTok/OpenAI网页版/Gemini区域风控。"
+  },
+  {
+    "id": "TW",
+    "name": "台湾",
+    "typicalRttRef": "35 - 65 ms (参考)",
+    "characteristics": "适合中文流媒体与巴哈姆特动画等；需留意部分节点存在YouTube送中(CN)风险。"
+  },
+  {
+    "id": "SG",
+    "name": "新加坡",
+    "typicalRttRef": "40 - 80 ms (参考)",
+    "characteristics": "东南亚重要枢纽，OpenAI与Gemini解锁记录在多组光速云测试中表现较丰富，但也出现过YT送中记录。"
+  },
+  {
+    "id": "JP",
+    "name": "日本",
+    "typicalRttRef": "50 - 90 ms (参考)",
+    "characteristics": "亚太内容与AI访问常用地区，部分廉价IP对Gemini或Abema存在区域失败。"
+  },
+  {
+    "id": "US",
+    "name": "美国",
+    "typicalRttRef": "130 - 220 ms (物理距离决定)",
+    "characteristics": "适合美区AI(OpenAI/Claude)及美区服务，受跨太平洋光缆距离影响RTT物理下限较高。"
+  },
+  {
+    "id": "EU_OTHER",
+    "name": "欧美及其他地区",
+    "typicalRttRef": "180 - 280+ ms",
+    "characteristics": "如英国、德国、法国、马来西亚、土耳其、泰国、巴西等，满足特定地区落地需求，高速节点较少。"
+  }
+]

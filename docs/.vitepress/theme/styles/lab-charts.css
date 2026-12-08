@@ -1,0 +1,124 @@
+/* Signal Tower Network Lab — Dark Observatory Visualization System */
+.st-lab {
+  background: var(--st-lab-bg);
+  color: var(--st-lab-text);
+  border: 1px solid var(--st-steel-grey);
+  border-radius: var(--st-radius-md);
+  padding: 1.25rem 1.35rem;
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.st-lab-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--st-lab-grid);
+  margin-bottom: 1rem;
+}
+
+.st-lab .st-lab-title,
+.st-prose .st-lab .st-lab-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #FAFAF7;
+}
+
+.st-prose .st-lab p {
+  color: var(--st-lab-text);
+}
+
+.st-prose .st-lab .st-lab-sub {
+  font-size: 0.78rem;
+  font-family: var(--st-font-mono);
+  color: var(--st-lab-muted);
+  margin-top: 0.2rem;
+}
+
+.st-lab-pill {
+  font-family: var(--st-font-mono);
+  font-size: 0.72rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 3px;
+  background: var(--st-lab-surface);
+  border: 1px solid var(--st-amber);
+  color: var(--st-amber);
+}
+
+.st-lab-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.st-lab-bar-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 145px;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.st-lab-track {
+  height: 12px;
+  background: #0F1820;
+  border: 1px solid var(--st-lab-grid);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.st-lab-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3A5F7D, #D98B36);
+}
+
+.st-lab-meta {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--st-lab-grid);
+  font-size: 0.78rem;
+  color: var(--st-lab-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.st-lab-table-details {
+  margin-top: 0.85rem;
+}
+
+.st-lab-table-details summary {
+  cursor: pointer;
+  color: var(--st-amber);
+  font-size: 0.8rem;
+  font-family: var(--st-font-mono);
+}
+
+.st-lab-table-details table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.6rem;
+  font-size: 0.82rem;
+  background: #111B24;
+  color: var(--st-lab-text);
+}
+
+.st-lab-table-details th,
+.st-lab-table-details td {
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--st-lab-grid);
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .st-lab-bar-row {
+    grid-template-columns: 76px 1fr 110px;
+    font-size: 0.8rem;
+  }
+}

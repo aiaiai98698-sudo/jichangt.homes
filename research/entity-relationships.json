@@ -1,0 +1,74 @@
+{
+  "updatedAt": "2026-12-08",
+  "entityTypes": [
+    "Brand",
+    "Plan",
+    "Client",
+    "Platform",
+    "Protocol",
+    "Core",
+    "Route",
+    "Region",
+    "TestSession",
+    "Evidence",
+    "PlatformService",
+    "RiskEvent"
+  ],
+  "relationships": [
+    {
+      "from": "Brand(guangsuyun)",
+      "relation": "OFFERS_PLAN",
+      "to": "Plan(7 tiers)"
+    },
+    {
+      "from": "Brand(guangsuyun)",
+      "relation": "USES_ROUTE_TYPE",
+      "to": "Route(IEPL, IPLC)"
+    },
+    {
+      "from": "Brand(guangsuyun)",
+      "relation": "SUPPORTS_PROTOCOL",
+      "to": "Protocol(VLESS, Shadowsocks, AnyTLS)"
+    },
+    {
+      "from": "Brand(guangsuyun)",
+      "relation": "COMPATIBLE_WITH",
+      "to": "Client(Clash Verge Rev, Shadowrocket, Proprietary)"
+    },
+    {
+      "from": "Brand(guangsuyun)",
+      "relation": "OBSERVED_IN",
+      "to": "TestSession(batch-2026-08-11, guangsuyun-miaoko-2026-08-19, text-2026-10-19)"
+    },
+    {
+      "from": "Client(Clash Verge Rev)",
+      "relation": "RUNS_ON_CORE",
+      "to": "Core(Mihomo)"
+    },
+    {
+      "from": "Client(Clash Verge Rev)",
+      "relation": "SUPPORTS_PLATFORM",
+      "to": "Platform(Windows, macOS, Linux)"
+    },
+    {
+      "from": "Client(Karing)",
+      "relation": "RUNS_ON_CORE",
+      "to": "Core(sing-box)"
+    },
+    {
+      "from": "Client(v2rayN)",
+      "relation": "RUNS_ON_CORE",
+      "to": "Core(Xray, sing-box, Mihomo)"
+    },
+    {
+      "from": "Core(Mihomo)",
+      "relation": "HANDLES_PROTOCOL",
+      "to": "Protocol(VLESS, Trojan, Shadowsocks, Hysteria 2, VMess)"
+    },
+    {
+      "from": "Evidence(24 images)",
+      "relation": "VERIFIES_WITH_LIMITS",
+      "to": "TestSession(batch-2026-08-11, batch-2026-07-18-19, guangsuyun-miaoko-2026-08-19)"
+    }
+  ]
+}

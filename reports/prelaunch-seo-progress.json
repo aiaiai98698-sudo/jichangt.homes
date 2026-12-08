@@ -1,0 +1,35 @@
+{
+  "project": "机场塔 (JichangT)",
+  "domain": "https://jichangt.homes",
+  "domainSource": "data/site-config.json",
+  "stage": "awaiting-deployment",
+  "stagesCompleted": [
+    "discovered",
+    "audited",
+    "in-progress",
+    "local-pass"
+  ],
+  "stagesPending": [
+    "awaiting-deployment",
+    "online-verified",
+    "platform-verified",
+    "submitted",
+    "indexed-confirmed"
+  ],
+  "indexable": true,
+  "urlScopeCount": 259,
+  "sitemapUrlCount": 258,
+  "contentBaseline": {
+    "non404Pages": 258,
+    "totalSourceCjk": 1033511,
+    "totalRenderedCjk": 1183125,
+    "repairQueueCount": 0
+  },
+  "verificationHooks": {
+    "google": false,
+    "bing": false,
+    "baidu": false,
+    "shenma": false
+  },
+  "updatedAt": "2026-12-08"
+}

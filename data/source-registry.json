@@ -1,0 +1,50 @@
+[
+  {
+    "sourceId": "src-guangsuyun-doc-2026-12-08",
+    "title": "主推光速云品牌信息.txt",
+    "type": "user_supplied",
+    "recordedAt": "2026-12-08"
+  },
+  {
+    "sourceId": "src-brand-list-2026-12-08",
+    "title": "推广机场品牌清单.txt",
+    "type": "user_supplied",
+    "recordedAt": "2026-12-08"
+  },
+  {
+    "sourceId": "src-clients-doc-2026-12-08",
+    "title": "第三方代理客户端.txt",
+    "type": "user_supplied",
+    "recordedAt": "2026-12-08"
+  },
+  {
+    "sourceId": "src-chart-spec-2026-08-11",
+    "title": "机场品牌图表样式.txt",
+    "type": "design_reference_only",
+    "recordedAt": "2026-08-11"
+  },
+  {
+    "sourceId": "src-content-matrix-2026-08-11",
+    "title": "内容矩阵.txt",
+    "type": "spec_reference_only",
+    "recordedAt": "2026-08-11"
+  },
+  {
+    "sourceId": "src-speedtest-manifest-2026-08-12",
+    "title": "README_16个机场测速实测资料_最新版.txt & speedtest-manifest.json",
+    "type": "measured_archive",
+    "recordedAt": "2026-08-12"
+  },
+  {
+    "sourceId": "src-guangsuyun-miaoko-2026-08-19",
+    "title": "光速云测试图解锁图 (5张 MiaoKo 截图)",
+    "type": "user_supplied_screenshot",
+    "recordedAt": "2026-08-19"
+  },
+  {
+    "sourceId": "src-official-clients-web-2026-12-08",
+    "title": "GitHub 官方开源仓库及 Apple App Store 官方页面公开核查",
+    "type": "third_party",
+    "recordedAt": "2026-12-08"
+  }
+]

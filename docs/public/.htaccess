@@ -1,0 +1,25 @@
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Force HTTPS fallback when not behind TLS VirtualHost
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^(.*)$ https://jichangt.homes/$1 [R=301,L]
+
+  # Redirect www to canonical apex domain over HTTPS
+  RewriteCond %{HTTP_HOST} ^www\.jichangt\.homes$ [NC]
+  RewriteRule ^(.*)$ https://jichangt.homes/$1 [R=301,L]
+
+  # Enforce trailing slash on directory-style canonical URLs when matching dir exists
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^(.+[^/])$ https://jichangt.homes/$1/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>

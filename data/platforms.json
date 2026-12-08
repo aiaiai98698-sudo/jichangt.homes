@@ -1,0 +1,32 @@
+[
+  {
+    "id": "windows",
+    "name": "Windows",
+    "notes": "桌面端主力平台，推荐关注 Mihomo 或 sing-box/Xray 活跃维护版本。"
+  },
+  {
+    "id": "macos",
+    "name": "macOS",
+    "notes": "必须区分 Intel (x64) 与 Apple Silicon (arm64/aarch64) 安装包。"
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "notes": "优先使用GitHub官方Release安装，防范Google Play第三方同名冒牌包。"
+  },
+  {
+    "id": "ios",
+    "name": "iOS / iPadOS",
+    "notes": "主流工具多需非大陆区Apple ID获取，且Shadowrocket/Stash/QX等常为付费应用。"
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "notes": "注意DEB、RPM、AppImage包格式与架构差异，无桌面环境可使用v2rayA或sing-box CLI。"
+  },
+  {
+    "id": "openwrt",
+    "name": "OpenWrt / 软路由",
+    "notes": "安装前须确认OpenWrt版本、CPU架构、包管理器及Firewall4/iptables依赖。"
+  }
+]

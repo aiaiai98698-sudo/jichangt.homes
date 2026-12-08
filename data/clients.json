@@ -1,0 +1,835 @@
+[
+  {
+    "slug": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "aliases": [
+      "CVR"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "cores": [
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64 (Apple Silicon / Linux)"
+    ],
+    "highlights": "Mihomo内核主流桌面图形客户端，支持订阅管理、规则分流、覆写与TUN虚拟网卡模式。"
+  },
+  {
+    "slug": "v2rayn",
+    "name": "v2rayN",
+    "aliases": [],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "cores": [
+      "xray",
+      "sing-box",
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "V2Ray URI",
+      "Clash YAML",
+      "sing-box JSON"
+    ],
+    "officialUrl": "https://github.com/2dust/v2rayN",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "支持Xray、sing-box及Mihomo多内核切换，适合多协议与精细化节点管理。"
+  },
+  {
+    "slug": "v2rayng",
+    "name": "v2rayNG",
+    "aliases": [],
+    "platforms": [
+      "android"
+    ],
+    "cores": [
+      "xray"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "V2Ray URI",
+      "Base64 Subscription"
+    ],
+    "officialUrl": "https://github.com/2dust/v2rayNG",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "highlights": "Android平台主流Xray生态客户端，支持节点链接与分应用代理。"
+  },
+  {
+    "slug": "flclash",
+    "name": "FlClash",
+    "aliases": [],
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "cores": [
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/concord-net/FlClash",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "基于Flutter构建的多端Mihomo客户端，界面简洁，提供macOS双架构及Linux多格式包。"
+  },
+  {
+    "slug": "clash-nyanpasu",
+    "name": "Clash Nyanpasu",
+    "aliases": [
+      "Nyanpasu"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "cores": [
+      "mihomo",
+      "clash-rs"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/libnyanpasu/clash-nyanpasu",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "基于Tauri的跨平台Clash图形端，强调多内核切换与配置文件增强。"
+  },
+  {
+    "slug": "clash-meta-for-android",
+    "name": "Clash Meta for Android",
+    "aliases": [
+      "CMFA"
+    ],
+    "platforms": [
+      "android"
+    ],
+    "cores": [
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "universal"
+    ],
+    "highlights": "MetaCubeX官方Android端Mihomo规则代理客户端，原样兼容标准Clash YAML订阅。"
+  },
+  {
+    "slug": "mihomo-party",
+    "name": "Mihomo Party",
+    "aliases": [
+      "Clash Party"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "cores": [
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/mihomo-party-org/clash-party",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "watch_maintenance",
+    "warningNote": "资料明确提醒：需单独核查当前维护状态，不宜未经核实就标为持续更新的首选客户端。",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "Mihomo图形化桌面客户端，常见于历史教程与配置迁移场景。"
+  },
+  {
+    "slug": "clash-mi",
+    "name": "Clash Mi",
+    "aliases": [],
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "cores": [
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/KaringX/clashmi",
+    "channel": "GitHub / App Store",
+    "license": "GPL-3.0",
+    "priceType": "free",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "基于Mihomo内核的全平台客户端，覆盖桌面、Android与非大陆区App Store。"
+  },
+  {
+    "slug": "shadowrocket",
+    "name": "Shadowrocket",
+    "aliases": [
+      "小火箭"
+    ],
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "cores": [
+      "proprietary"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "AnyTLS"
+    ],
+    "configFormats": [
+      "URI",
+      "Shadowrocket Conf",
+      "Clash Partial"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "channel": "App Store (非大陆区)",
+    "license": "Proprietary",
+    "priceType": "paid_app_store",
+    "maintenanceStatus": "active",
+    "warningNote": "美区等非大陆区App Store显示为付费应用，切勿轻信所谓官网破解版下载站。",
+    "architectures": [
+      "arm64 (iOS / Apple Silicon)"
+    ],
+    "highlights": "iOS/iPadOS平台使用最广泛的规则代理客户端，支持订阅导入、流量统计与请求日志查看。"
+  },
+  {
+    "slug": "stash",
+    "name": "Stash",
+    "aliases": [],
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "cores": [
+      "proprietary"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "channel": "App Store (非大陆区)",
+    "license": "Proprietary",
+    "priceType": "paid_app_store",
+    "maintenanceStatus": "active",
+    "warningNote": "在美区等非大陆区App Store为付费应用，实际售价依地区而定。",
+    "architectures": [
+      "arm64"
+    ],
+    "highlights": "原生面向iOS/macOS的Clash YAML规则客户端，支持策略组与配置覆写。"
+  },
+  {
+    "slug": "quantumult-x",
+    "name": "Quantumult X",
+    "aliases": [
+      "圈X",
+      "QX"
+    ],
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "cores": [
+      "proprietary"
+    ],
+    "protocols": [
+      "VMess",
+      "VLESS",
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "configFormats": [
+      "QX Conf"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "channel": "App Store (非大陆区)",
+    "license": "Proprietary",
+    "priceType": "paid_app_store",
+    "maintenanceStatus": "active",
+    "warningNote": "在非大陆区App Store为付费应用，不支持直接生搬Clash全套规则。",
+    "architectures": [
+      "arm64"
+    ],
+    "highlights": "主打精细规则分流、HTTP重写、脚本与自定义DNS的高级iOS代理工具。"
+  },
+  {
+    "slug": "surge",
+    "name": "Surge 5 / Surge Mac",
+    "aliases": [
+      "Surge"
+    ],
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "cores": [
+      "proprietary"
+    ],
+    "protocols": [
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "Snell"
+    ],
+    "configFormats": [
+      "Surge Conf"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/surge-5/id1442620678",
+    "channel": "App Store / nssurge.com",
+    "license": "Proprietary",
+    "priceType": "paid_subscription_iap",
+    "maintenanceStatus": "active",
+    "warningNote": "包含应用内购买或高阶授权费用，VLESS支持需核对最新协议/模块说明。",
+    "architectures": [
+      "arm64",
+      "x64 (Mac)"
+    ],
+    "highlights": "iOS与macOS平台资深网络调试、抓包分析与高阶规则代理工具。"
+  },
+  {
+    "slug": "sing-box",
+    "name": "sing-box (SFA / SFI / SFM)",
+    "aliases": [
+      "sing-box"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "sing-box JSON"
+    ],
+    "officialUrl": "https://github.com/SagerNet/sing-box",
+    "channel": "GitHub / 官方文档 / App Store",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "通用现代代理平台与官方客户端（SFA/SFI/SFM），使用原生JSON配置。"
+  },
+  {
+    "slug": "hiddify",
+    "name": "Hiddify",
+    "aliases": [
+      "Hiddify App"
+    ],
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "sing-box JSON",
+      "Clash YAML",
+      "URI"
+    ],
+    "officialUrl": "https://github.com/hiddify/hiddify-app",
+    "channel": "GitHub / App Store",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "基于sing-box的跨平台新手友好客户端，支持自动选点与多格式订阅导入。"
+  },
+  {
+    "slug": "karing",
+    "name": "Karing",
+    "aliases": [],
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML",
+      "sing-box JSON",
+      "URI"
+    ],
+    "officialUrl": "https://github.com/KaringX/karing",
+    "channel": "GitHub / App Store",
+    "license": "GPL-3.0",
+    "priceType": "free",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64"
+    ],
+    "highlights": "sing-box系跨平台客户端，支持多订阅聚合与面向新手的规则管理。"
+  },
+  {
+    "slug": "nekobox",
+    "name": "NekoBox for Android",
+    "aliases": [
+      "NekoBox"
+    ],
+    "platforms": [
+      "android"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "URI",
+      "sing-box JSON"
+    ],
+    "officialUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "channel": "GitHub (警告勿用第三方Play版)",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "limited_maintenance",
+    "warningNote": "官方项目已提示维护资源有限，并特别警告不要使用Google Play上已被第三方控制的同名NekoBox版本。",
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ],
+    "highlights": "适合具备一定网络基础的Android进阶用户使用sing-box内核。"
+  },
+  {
+    "slug": "streisand",
+    "name": "Streisand",
+    "aliases": [],
+    "platforms": [
+      "ios"
+    ],
+    "cores": [
+      "xray",
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "URI",
+      "Subscription"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/streisand/id6450534064",
+    "channel": "App Store (非大陆区)",
+    "license": "Proprietary",
+    "priceType": "free_with_iap",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "arm64"
+    ],
+    "highlights": "支持VLESS Reality、Hysteria 2与TUIC等现代协议的iOS免费起步客户端。"
+  },
+  {
+    "slug": "potatso",
+    "name": "Potatso",
+    "aliases": [
+      "土豆丝"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "cores": [
+      "proprietary"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "ShadowsocksR",
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "URI",
+      "Subscription"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app/potatso/id1239860606",
+    "channel": "App Store / potatso.com",
+    "license": "Proprietary",
+    "priceType": "free_with_iap",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "arm64"
+    ],
+    "highlights": "老牌iOS代理客户端，新版已拓展对VLESS/Hysteria 2等协议的支持。"
+  },
+  {
+    "slug": "oneclick",
+    "name": "OneClick",
+    "aliases": [],
+    "platforms": [
+      "ios"
+    ],
+    "cores": [
+      "proprietary"
+    ],
+    "protocols": [
+      "VMess",
+      "Shadowsocks",
+      "Trojan"
+    ],
+    "configFormats": [
+      "URI",
+      "Subscription"
+    ],
+    "officialUrl": "https://apps.apple.com/us/app",
+    "channel": "App Store (核对开发者信息)",
+    "license": "Proprietary",
+    "priceType": "free_or_iap",
+    "maintenanceStatus": "watch_maintenance",
+    "warningNote": "App Store同名工具较多，下载前须仔细核对开发者信息并注意协议覆盖边界。",
+    "architectures": [
+      "arm64"
+    ],
+    "highlights": "面向VMess、Shadowsocks与Trojan基础订阅的轻量iOS工具。"
+  },
+  {
+    "slug": "v2raya",
+    "name": "v2rayA",
+    "aliases": [],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos",
+      "openwrt"
+    ],
+    "cores": [
+      "xray",
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "configFormats": [
+      "URI",
+      "Subscription"
+    ],
+    "officialUrl": "https://github.com/v2rayA/v2rayA",
+    "channel": "GitHub",
+    "license": "AGPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x64",
+      "arm64",
+      "mips"
+    ],
+    "highlights": "提供Web控制面板的Linux透明代理客户端，适合无桌面Linux主机或旁路由。"
+  },
+  {
+    "slug": "openclash",
+    "name": "OpenClash",
+    "aliases": [],
+    "platforms": [
+      "openwrt"
+    ],
+    "cores": [
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/vernesong/OpenClash",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "mipsle"
+    ],
+    "highlights": "OpenWrt生态使用最广泛的Mihomo/Clash规则透明代理插件。"
+  },
+  {
+    "slug": "passwall2",
+    "name": "PassWall2",
+    "aliases": [
+      "PW2"
+    ],
+    "platforms": [
+      "openwrt"
+    ],
+    "cores": [
+      "xray",
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "URI",
+      "Subscription"
+    ],
+    "officialUrl": "https://github.com/xiaorouji/openwrt-passwall2",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x86_64",
+      "aarch64",
+      "mips"
+    ],
+    "highlights": "基于Xray/sing-box的OpenWrt分流路由插件，支持节点分流与游戏UDP。"
+  },
+  {
+    "slug": "nikki",
+    "name": "Nikki (原MihomoTProxy)",
+    "aliases": [
+      "MihomoTProxy"
+    ],
+    "platforms": [
+      "openwrt"
+    ],
+    "cores": [
+      "mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "officialUrl": "https://github.com/nikkinets/nikki",
+    "channel": "GitHub",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "warningNote": "项目明确要求 OpenWrt 24.10 及以上（Firewall4 / nftables）版本环境。",
+    "architectures": [
+      "x86_64",
+      "aarch64"
+    ],
+    "highlights": "面向OpenWrt 24.10+的轻量Mihomo透明代理插件。"
+  },
+  {
+    "slug": "homeproxy",
+    "name": "HomeProxy",
+    "aliases": [],
+    "platforms": [
+      "openwrt"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "sing-box JSON",
+      "Subscription"
+    ],
+    "officialUrl": "https://github.com/immortalwrt/homeproxy",
+    "channel": "GitHub (ImmortalWrt / 社区分支)",
+    "license": "GPL-3.0",
+    "priceType": "free_open_source",
+    "maintenanceStatus": "active",
+    "architectures": [
+      "x86_64",
+      "aarch64"
+    ],
+    "highlights": "专为ImmortalWrt/OpenWrt打造的现代sing-box LuCI透明代理插件。"
+  }
+]

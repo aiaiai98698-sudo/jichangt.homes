@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460" width="420" height="460" fill="none">
+  <defs>
+    <radialGradient id="beaconGlow" cx="50%" cy="18%" r="40%">
+      <stop offset="0%" stop-color="#D98B36" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#D98B36" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="210" cy="84" r="145" fill="url(#beaconGlow)"/>
+  <!-- Architectural grid -->
+  <path d="M30 410H390M60 350H360M85 290H335M115 230H305M145 170H275" stroke="#DDDED9" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Tower signal arcs -->
+  <path d="M164 62C186 42 234 42 256 62" stroke="#D98B36" stroke-width="2" stroke-linecap="round"/>
+  <path d="M138 44C174 14 246 14 282 44" stroke="#D98B36" stroke-width="1.6" stroke-opacity="0.65" stroke-linecap="round"/>
+  <path d="M112 26C162 -12 258 -12 308 26" stroke="#30373E" stroke-width="1.2" stroke-opacity="0.35" stroke-linecap="round"/>
+  <!-- Observation Deck T-Crossbar -->
+  <rect x="130" y="108" width="160" height="14" rx="2" fill="#17232D"/>
+  <path d="M138 115H282" stroke="#D98B36" stroke-width="2"/>
+  <!-- Spire & Beacon -->
+  <path d="M210 78V108" stroke="#17232D" stroke-width="3.5"/>
+  <circle cx="210" cy="74" r="6.5" fill="#D98B36"/>
+  <circle cx="210" cy="74" r="12" stroke="#D98B36" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Main Structural Shaft & Lattice -->
+  <path d="M188 122L152 410M232 122L268 410M210 122V410" stroke="#17232D" stroke-width="2.5"/>
+  <path d="M182 170L238 170M176 230L244 230M168 290L252 290M160 350L260 350" stroke="#30373E" stroke-width="1.8"/>
+  <path d="M182 170L244 230M238 170L176 230M176 230L252 290M244 230L168 290M168 290L260 350M252 290L160 350M160 350L268 410M260 350L152 410" stroke="#646D74" stroke-width="1.2"/>
+  <!-- Base Foundation -->
+  <rect x="116" y="410" width="188" height="14" rx="2" fill="#30373E"/>
+  <rect x="92" y="424" width="236" height="8" rx="1" fill="#17232D"/>
+  <!-- Floor Elevation Markers -->
+  <text x="292" y="174" fill="#646D74" font-family="ui-monospace,Menlo,monospace" font-size="11">F01 SELECTION</text>
+  <text x="292" y="234" fill="#646D74" font-family="ui-monospace,Menlo,monospace" font-size="11">F02 PRICING</text>
+  <text x="292" y="294" fill="#D98B36" font-family="ui-monospace,Menlo,monospace" font-size="11" font-weight="700">F03 OBSERVATORY</text>
+  <text x="292" y="354" fill="#646D74" font-family="ui-monospace,Menlo,monospace" font-size="11">F04 TECH / ROUTES</text>
+  <text x="292" y="414" fill="#646D74" font-family="ui-monospace,Menlo,monospace" font-size="11">F05 RISK INTEL</text>
+</svg>

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mihomo",
+    "name": "Mihomo (Clash.Meta)",
+    "officialUrl": "https://github.com/MetaCubeX/mihomo",
+    "summary": "Clash停更后由MetaCubeX继续维护的开源规则代理内核。"
+  },
+  {
+    "id": "sing-box",
+    "name": "sing-box",
+    "officialUrl": "https://github.com/SagerNet/sing-box",
+    "summary": "新一代通用跨平台代理核心平台，采用原生JSON配置。"
+  },
+  {
+    "id": "xray",
+    "name": "Xray-core",
+    "officialUrl": "https://github.com/XTLS/Xray-core",
+    "summary": "支持VLESS、XTLS、Reality等特性的主流开源代理内核。"
+  },
+  {
+    "id": "proprietary",
+    "name": "闭源商业内核",
+    "officialUrl": null,
+    "summary": "如Shadowrocket、Stash、Surge与各机场自研专属客户端内部实现。"
+  }
+]

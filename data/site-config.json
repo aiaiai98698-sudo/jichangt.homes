@@ -1,0 +1,30 @@
+{
+  "domain": "https://jichangt.homes",
+  "brandZh": "机场塔",
+  "brandEn": "JichangT",
+  "concept": "Network Observatory 网络观测塔",
+  "slogan": "站得更高，看得更清，选得更稳。",
+  "subtitle": "机场推荐、线路研究、性能数据与网络选择指南。",
+  "primaryCommercialBrand": "guangsuyun",
+  "language": "zh-CN",
+  "indexable": true,
+  "telegramHandle": "@XXFF555333",
+  "telegramUrl": "https://t.me/XXFF555333",
+  "commercialOrder": [
+    "guangsuyun",
+    "twilight",
+    "flycat",
+    "breezenet",
+    "dalaoyun",
+    "xingdaomeng",
+    "jilianyun",
+    "speedworld",
+    "invisible",
+    "u1s1",
+    "weituyun",
+    "guangnianti",
+    "kuaili"
+  ],
+  "dataUpdatedAt": "2026-12-08",
+  "copyright": "Copyright © 2026 机场塔 JichangT"
+}

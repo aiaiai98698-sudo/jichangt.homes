@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "guangsuyun",
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "nameEn": "Guangsuyun",
+    "archiveOrder": 1,
+    "commercialRank": 1,
+    "isPrimaryCommercial": true,
+    "operationStatus": "active_record",
+    "foundedYear": "2020",
+    "accentColor": "#D98B36",
+    "routeTypes": [
+      "IEPL专线",
+      "企业级内网专线",
+      "IPLC(部分套餐)"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "Clash",
+      "Shadowrocket"
+    ],
+    "deviceLimit": "不限设备（部分套餐）",
+    "trafficMultiplier": "1x",
+    "nominalBandwidth": "单节点最高2.5Gbps",
+    "regions": [
+      "香港×20",
+      "台湾×5",
+      "日本×10",
+      "新加坡×10",
+      "美国×10",
+      "马来西亚×2",
+      "英国",
+      "法国",
+      "德国",
+      "土耳其",
+      "泰国",
+      "巴西"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "coupons": [
+      "AMM"
+    ],
+    "tagline": "老牌综合型机场 / 7档全周期套餐 / IEPL与IPLC资料 / 自研与第三方订阅双支持",
+    "hasFullPlanTable": true,
+    "planCount": 7,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-guangsuyun-0811",
+      "ev-gsy-miaoko-ct",
+      "ev-gsy-miaoko-cmcc",
+      "ev-gsy-miaoko-cu",
+      "ev-gsy-miaoko-unlock",
+      "ev-gsy-miaoko-speed"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "twilight",
+    "slug": "twilight",
+    "name": "暮光加速",
+    "nameEn": "Twilight",
+    "archiveOrder": 2,
+    "commercialRank": 2,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2023",
+    "accentColor": "#4F6D8A",
+    "routeTypes": [
+      "BGP智能调度",
+      "专线级出口"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": "多设备同时在线",
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "亚太",
+      "欧美（具体未详列）"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "muguang5555"
+    ],
+    "tagline": "BGP智能调度与多设备支持 / 全平台覆盖 / 3档一次性不限时包",
+    "hasFullPlanTable": true,
+    "planCount": 9,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "flycat",
+    "slug": "flycat",
+    "name": "飞猫云",
+    "nameEn": "FlyCat",
+    "archiveOrder": 3,
+    "commercialRank": 3,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2023",
+    "accentColor": "#2E7D6B",
+    "routeTypes": [
+      "轻量加速（具体专线未标）"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": false,
+    "thirdPartyClients": [],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "亚太",
+      "欧美等热门地区"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "flycat888"
+    ],
+    "tagline": "专属客户端下载登录即用 / 新手免配置 / 学生版84元年付",
+    "hasFullPlanTable": true,
+    "planCount": 7,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-flycat-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "breezenet",
+    "slug": "breezenet",
+    "name": "微风网络",
+    "nameEn": "BreezeNet",
+    "archiveOrder": 4,
+    "commercialRank": 4,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2023",
+    "accentColor": "#3B7A9E",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "flat888"
+    ],
+    "tagline": "IEPL专线+VLESS / 137元年付至1200GB月付 / 含历史7元价格差异记录",
+    "hasFullPlanTable": true,
+    "planCount": 6,
+    "historicalPlanCount": 1,
+    "screenshotEvidenceIds": [
+      "ev-breezenet-0719"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "dalaoyun",
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "nameEn": "Dalaoyun",
+    "archiveOrder": 5,
+    "commercialRank": 5,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#5C6B73",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "dly888"
+    ],
+    "tagline": "低预算年付约5.6元/月(60GB) / 季付及以上7折 / 缺完整套餐表与逐区测速",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "xingdaomeng",
+    "slug": "xingdaomeng",
+    "name": "星岛梦",
+    "nameEn": "Xingdaomeng",
+    "archiveOrder": 6,
+    "commercialRank": 6,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2020",
+    "accentColor": "#7C6394",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限设备使用",
+    "trafficMultiplier": "1x",
+    "nominalBandwidth": null,
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "美国",
+      "新加坡",
+      "韩国",
+      "东南亚"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "nmw888"
+    ],
+    "tagline": "2020年运营 / IEPL专线 / 1倍流量不限设备 / 含3档不限时包",
+    "hasFullPlanTable": true,
+    "planCount": 9,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-xingdaomeng-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "jilianyun",
+    "slug": "jilianyun",
+    "name": "极连云",
+    "nameEn": "Jilianyun",
+    "archiveOrder": 7,
+    "commercialRank": 7,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#2F6F8F",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方客户端"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "ji8888"
+    ],
+    "tagline": "商业推荐第7位 / 18元月付100GB入门 / IEPL+自研与第三方双支持",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-jilianyun-0811"
+    ],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "speedworld",
+    "slug": "speedworld",
+    "name": "速界",
+    "nameEn": "SpeedWorld",
+    "archiveOrder": 8,
+    "commercialRank": 8,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#3E7B75",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "sss1111"
+    ],
+    "tagline": "25元/月150GB / IEPL+VLESS / 资料明确强调AI工具场景且不作永久可用承诺",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-speedworld-0811"
+    ],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "invisible",
+    "slug": "invisible",
+    "name": "隐形人",
+    "nameEn": "Invisible",
+    "archiveOrder": 9,
+    "commercialRank": 9,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#4A5568",
+    "routeTypes": [
+      "企业级IPLC专线直连"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": false,
+    "thirdPartyClients": [],
+    "deviceLimit": "多设备同时在线",
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "香港",
+      "日本",
+      "美国",
+      "新加坡",
+      "台湾"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "yxr888",
+      "moon80(8折候选)"
+    ],
+    "tagline": "IPLC+专属客户端（不提供订阅链接） / 月付24元144GB / 存旧摘要流量与双优惠码差异",
+    "hasFullPlanTable": true,
+    "planCount": 9,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "u1s1",
+    "slug": "u1s1",
+    "name": "U1S1",
+    "nameEn": "U1S1",
+    "archiveOrder": 10,
+    "commercialRank": 10,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2025",
+    "accentColor": "#8B5E34",
+    "routeTypes": [
+      "IPLC专线"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限设备同时连接",
+    "trafficMultiplier": null,
+    "nominalBandwidth": "2000Mbps(官方宣称)",
+    "regions": [
+      "香港",
+      "台湾",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "akaka"
+    ],
+    "tagline": "2025年运营 / IPLC专线 / 大流量至1500GB/月 / 旧文1000GB一次性包未在表内",
+    "hasFullPlanTable": true,
+    "planCount": 5,
+    "historicalPlanCount": 1,
+    "screenshotEvidenceIds": [
+      "ev-u1s1-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "weituyun",
+    "slug": "weituyun",
+    "name": "唯兔云",
+    "nameEn": "WeituYun",
+    "archiveOrder": 11,
+    "commercialRank": 11,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2023",
+    "accentColor": "#9B526B",
+    "routeTypes": [
+      "IPLC专线"
+    ],
+    "protocols": [
+      "Trojan"
+    ],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限设备连接",
+    "trafficMultiplier": "1x",
+    "nominalBandwidth": "不限速(官方宣称)",
+    "regions": [
+      "香港",
+      "台湾",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "weitu666"
+    ],
+    "tagline": "IPLC+Trojan / 19.90元常规月付 + 14.9元节假日限时 + 79.90元年付限量款",
+    "hasFullPlanTable": true,
+    "planCount": 10,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-weituyun-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "guangnianti",
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "nameEn": "Guangnianti",
+    "archiveOrder": 12,
+    "commercialRank": 12,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2025",
+    "accentColor": "#4D6D9A",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "gnt6666"
+    ],
+    "tagline": "2025年运营 / 18元/月110GB（比极连云同价多10GB） / IEPL+VLESS",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-guangnianti-0811"
+    ],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "kuaili",
+    "slug": "kuaili",
+    "name": "快狸",
+    "nameEn": "KuaiLi",
+    "archiveOrder": 13,
+    "commercialRank": 13,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": null,
+    "accentColor": "#C06C30",
+    "routeTypes": [
+      "内网穿透专线",
+      "三网优化"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "Clash(仅限一次性订阅)",
+      "Shadowrocket(仅限一次性订阅)"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "日本",
+      "台湾",
+      "美国",
+      "香港",
+      "新加坡",
+      "马来西亚",
+      "泰国",
+      "德国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "kl888(8折)",
+      "kuaili101(三年付6折)"
+    ],
+    "tagline": "商业推荐第13位 / 月付15元50GB起 / Clash仅限一次性订阅 / 年付30GB重置周期未注明",
+    "hasFullPlanTable": true,
+    "planCount": 6,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-kuaili-0811"
+    ],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "xiaoming-cloud",
+    "slug": "xiaoming-cloud",
+    "name": "小明 Cloud",
+    "nameEn": "Xiaoming Cloud",
+    "archiveOrder": 14,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#496A81",
+    "routeTypes": [
+      "内网穿透专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "Clash",
+      "Shadowrocket"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "xm688"
+    ],
+    "tagline": "低价大流量月付5元600GB起 / 365天20元600G与40元2000G为全年总流量",
+    "hasFullPlanTable": true,
+    "planCount": 5,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "ermaoyun",
+    "slug": "ermaoyun",
+    "name": "二猫云",
+    "nameEn": "ErmaoYun",
+    "archiveOrder": 15,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2023",
+    "accentColor": "#6B5B95",
+    "routeTypes": [
+      "全线IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限设备连接数",
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "香港",
+      "台湾",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "ermao5555"
+    ],
+    "tagline": "非顶部13家名单 / 定制客户端+IEPL+VLESS / 20元130GB起",
+    "hasFullPlanTable": true,
+    "planCount": 6,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-ermaoyun-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "wuyou",
+    "slug": "wuyou",
+    "name": "无忧链接",
+    "nameEn": "WuyouLink",
+    "archiveOrder": 16,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2025",
+    "accentColor": "#3C7A89",
+    "routeTypes": [
+      "综合优化线路"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [
+      "历史与专属客户端描述存在差异"
+    ],
+    "deviceLimit": "不限设备数量",
+    "trafficMultiplier": "1x(无倍率)",
+    "nominalBandwidth": "不限速(官方宣称)",
+    "regions": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "wuyou666"
+    ],
+    "tagline": "含2026-07-18 21:40/21:47晚高峰实测图与解锁图 / 79元年付40GB/月",
+    "hasFullPlanTable": true,
+    "planCount": 7,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-wuyou-0718-speed",
+      "ev-wuyou-0718-unlock"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "firefly",
+    "slug": "firefly",
+    "name": "Firefly",
+    "nameEn": "Firefly",
+    "archiveOrder": 17,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": null,
+    "accentColor": "#B5653B",
+    "routeTypes": [
+      "IPLC专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": false,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限客户端及设备数量",
+    "trafficMultiplier": null,
+    "nominalBandwidth": "全节点不限速(官方宣称)",
+    "regions": [
+      "香港",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "USDT(2026-08-09记录)"
+    ],
+    "coupons": [
+      "firefly(8折，年付不适用)"
+    ],
+    "tagline": "IPLC+VLESS专属客户端 / 保留双推广链接与2026-08-09多周期历史价格",
+    "hasFullPlanTable": true,
+    "planCount": 6,
+    "historicalPlanCount": 20,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "yuzoucloud",
+    "slug": "yuzoucloud",
+    "name": "宇宙云",
+    "nameEn": "YuzouCloud",
+    "archiveOrder": 18,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "historical",
+    "foundedYear": null,
+    "accentColor": "#64748B",
+    "routeTypes": [
+      "三网优化(历史资料)"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": null,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "60+节点(历史资料)"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "YUZHOU553(历史新用户8折)"
+    ],
+    "tagline": "历史档案 / 现存96元/年起与2026-08-11测速图 / 月流量与完整套餐待补充",
+    "hasFullPlanTable": false,
+    "planCount": 0,
+    "historicalPlanCount": 1,
+    "screenshotEvidenceIds": [
+      "ev-yuzoucloud-0811"
+    ],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "historical",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "civetnet",
+    "slug": "civetnet",
+    "name": "灵猫网络",
+    "nameEn": "CivetNet",
+    "archiveOrder": 19,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2025",
+    "accentColor": "#2F6690",
+    "routeTypes": [
+      "专线加速"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": false,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限设备使用",
+    "trafficMultiplier": "1x",
+    "nominalBandwidth": "不限速(官方宣称)",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "美国",
+      "新加坡"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "lmao888",
+      "lingmao(8折，年付小包不适用)"
+    ],
+    "tagline": "2025年运营 / 专属客户端 / 详细表25元150GB与旧摘要19元存历史差异",
+    "hasFullPlanTable": true,
+    "planCount": 6,
+    "historicalPlanCount": 1,
+    "screenshotEvidenceIds": [
+      "ev-civetnet-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "yifanyun",
+    "slug": "yifanyun",
+    "name": "一翻云",
+    "nameEn": "YifanYun",
+    "archiveOrder": 20,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2025",
+    "accentColor": "#357266",
+    "routeTypes": [
+      "IEPL物理专线",
+      "原生住宅IP(官方)"
+    ],
+    "protocols": [
+      "Hysteria 2",
+      "VLESS-Reality",
+      "Shadowsocks"
+    ],
+    "hasProprietaryClient": null,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限设备数量",
+    "trafficMultiplier": null,
+    "nominalBandwidth": "单节点2Gbps(官方宣称)",
+    "regions": [
+      "香港",
+      "台湾",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "1FLYYUN(9折)"
+    ],
+    "tagline": "2025年运营 / Hysteria 2 + VLESS-Reality + SS三协议 / 含8/11实测与10/19记录",
+    "hasFullPlanTable": true,
+    "planCount": 8,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-yifanyun-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "sogoyun",
+    "slug": "sogoyun",
+    "name": "SOGO云",
+    "nameEn": "SOGOYun",
+    "archiveOrder": 21,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": null,
+    "accentColor": "#515A6E",
+    "routeTypes": [
+      "IEPL专线",
+      "三网BGP优化"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": false,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限设备数量",
+    "trafficMultiplier": null,
+    "nominalBandwidth": "不限速(官方宣称)",
+    "regions": [
+      "15个国家和地区(品牌资料)"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "SOGO10000(9折候选)",
+      "sss777"
+    ],
+    "tagline": "IEPL+BGP+自研客户端（不提供订阅链接） / 含8/11实测图",
+    "hasFullPlanTable": true,
+    "planCount": 9,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-sogoyun-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "kexinyun",
+    "slug": "kexinyun",
+    "name": "可信云",
+    "nameEn": "KexinYun",
+    "archiveOrder": 22,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#4A6FA5",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方客户端"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "kkk333"
+    ],
+    "tagline": "25元/月150GB / 明确缺少AI/流媒体统一实测 / 8/11截图日期需复核",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-kexinyun-0811"
+    ],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "shanyue",
+    "slug": "shanyue",
+    "name": "闪跃",
+    "nameEn": "FlashLeap",
+    "archiveOrder": 23,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": null,
+    "accentColor": "#8A6B4A",
+    "routeTypes": [
+      "IPLC纯专线"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": false,
+    "thirdPartyClients": [],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "香港",
+      "台湾",
+      "新加坡",
+      "日本",
+      "美国"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "shanyue(8折，年付不适用)"
+    ],
+    "tagline": "IPLC+专属客户端（不提供订阅链接） / 24元/月150GB起",
+    "hasFullPlanTable": true,
+    "planCount": 5,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "globalcloud",
+    "slug": "globalcloud",
+    "name": "全球云",
+    "nameEn": "GlobalCloud",
+    "archiveOrder": 24,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": null,
+    "accentColor": "#33658A",
+    "routeTypes": [
+      "IPLC/IEPL专线中转",
+      "BGP智能优化"
+    ],
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": false,
+    "thirdPartyClients": [],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": "2Gbps+带宽资源(官方)",
+    "regions": [
+      "全球60+节点"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "qq88(8折候选)",
+      "qqy7777"
+    ],
+    "tagline": "Trojan/SS双协议 / 专属客户端 / 含8/11实测图",
+    "hasFullPlanTable": true,
+    "planCount": 9,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [
+      "ev-globalcloud-0811"
+    ],
+    "hasTextSpeedRecord": true,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "shandianshu",
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "nameEn": "Shandianshu",
+    "archiveOrder": 25,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#6E7F80",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "sd88"
+    ],
+    "tagline": "5.6元/月折算年付低预算档 / 季付及以上7折 / 缺完整价格表与逐区测速",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "yunjiexian",
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "nameEn": "Yunjiexian",
+    "archiveOrder": 26,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#4C6A92",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "yjx888"
+    ],
+    "tagline": "5.6元/月折算档 / 保留双推广入口(URL无Hash原样保留)",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "liulianyun",
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "nameEn": "Liulianyun",
+    "archiveOrder": 27,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#7E7F47",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "ll88"
+    ],
+    "tagline": "5.6元/月折算档 / 协议类型品牌资料未统一提供",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "shenxing",
+    "slug": "shenxing",
+    "name": "神行加速",
+    "nameEn": "Shenxing",
+    "archiveOrder": 28,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#5E6B84",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "xs0077"
+    ],
+    "tagline": "年付折合约14元/月120GB / 新用户7折 / 介于5.6元档与20元档之间",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "huanqiuti",
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "nameEn": "Huanqiuti",
+    "archiveOrder": 29,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2024",
+    "accentColor": "#3F6A78",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "第三方订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [
+      "HQ66"
+    ],
+    "tagline": "5.6元/月折算档 / 原始注册URL无Hash原样保留",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "tiziyun",
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "nameEn": "TiziYun",
+    "archiveOrder": 30,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "active_record",
+    "foundedYear": "2025",
+    "accentColor": "#437C90",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "hasProprietaryClient": true,
+    "supportsThirdPartySub": true,
+    "thirdPartyClients": [
+      "通用订阅"
+    ],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": "2Gbps+独立带宽(官方)",
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国",
+      "台湾(60+节点)"
+    ],
+    "paymentMethods": [],
+    "coupons": [
+      "tiziyun"
+    ],
+    "tagline": "2025年运营 / 年付约7.4元/月(60GB) / 全平台自研客户端与通用订阅双支持",
+    "hasFullPlanTable": false,
+    "planCount": 1,
+    "historicalPlanCount": 0,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "user_supplied",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "lingdongyun",
+    "slug": "lingdongyun",
+    "name": "灵动云",
+    "nameEn": "LingdongYun",
+    "archiveOrder": 31,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "historical",
+    "foundedYear": "2025",
+    "accentColor": "#6B7280",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [
+      "VLESS",
+      "Trojan(页面混提)"
+    ],
+    "hasProprietaryClient": false,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": "不限速不限设备(历史)",
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "台湾",
+      "美国"
+    ],
+    "paymentMethods": [
+      "支付宝",
+      "USDT",
+      "微信需客服"
+    ],
+    "coupons": [],
+    "tagline": "2026-08-09历史档案 / 2026-07-20历史测试摘要：OpenAI解锁较好但TikTok多失败、YT送中",
+    "hasFullPlanTable": false,
+    "planCount": 0,
+    "historicalPlanCount": 29,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "historical",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "wavenet",
+    "slug": "wavenet",
+    "name": "浪网",
+    "nameEn": "WaveNet",
+    "archiveOrder": 32,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "historical",
+    "foundedYear": null,
+    "accentColor": "#64748B",
+    "routeTypes": [
+      "IEPL专线"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": null,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [],
+    "coupons": [],
+    "tagline": "2026-08-09历史档案 / 入门档流量原文缺字标null / 未实测",
+    "hasFullPlanTable": false,
+    "planCount": 0,
+    "historicalPlanCount": 29,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "historical",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "edgenova",
+    "slug": "edgenova",
+    "name": "边缘节点",
+    "nameEn": "EdgeNova",
+    "archiveOrder": 33,
+    "commercialRank": null,
+    "isPrimaryCommercial": false,
+    "operationStatus": "historical",
+    "foundedYear": null,
+    "accentColor": "#64748B",
+    "routeTypes": [
+      "高速直连",
+      "IPLC"
+    ],
+    "protocols": [],
+    "hasProprietaryClient": null,
+    "supportsThirdPartySub": null,
+    "thirdPartyClients": [],
+    "deviceLimit": null,
+    "trafficMultiplier": null,
+    "nominalBandwidth": null,
+    "regions": [],
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "coupons": [
+      "TH888(8折)"
+    ],
+    "tagline": "2026-08-09历史档案 / 限时月付15元72G起 / 无逐地区测速证据",
+    "hasFullPlanTable": false,
+    "planCount": 0,
+    "historicalPlanCount": 18,
+    "screenshotEvidenceIds": [],
+    "hasTextSpeedRecord": false,
+    "dataStatus": "historical",
+    "sourceId": "src-brand-list-2026-12-08",
+    "verifiedAt": "2026-12-08"
+  }
+]

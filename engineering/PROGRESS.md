@@ -1,0 +1,5 @@
+# PROGRESS — 当前施工日志
+
+- **2026-12-08 18:56**：全部 Phase 00–12 构建任务完成。`npm run verify`（含 `typecheck`、`audit:data`、`build` + Pagefind、`audit:content`、`audit:seo`、`audit:links`、`audit:evidence`、`audit:browser`）全部通过，退出码为 0。当前网站处于本地静态构建完成、等待用户审阅与后续正式部署授权状态（`indexable: false`）。
+- **2026-12-08 22:09**：完成全站 258 篇内容页的分级深度 SEO/GEO 扩写与 `SignalTowerLayout.vue` 日期格式化/动态 H2-H3 目录升级。最新全量 `NODE_OPTIONS="--max-old-space-size=4096" npm run verify` 退出码 `0`：全站 `258/258` 内容页达标（`underTarget=0`），累计 **1,033,020 纯汉字**（光速云旗舰评测 **12,797 字**），Pagefind 索引 **258 页 / 15,616 词**，0 处 `**` 解析缺陷、0 死链，Playwright E2E 全通过（`indexable: false` 保持不变）。
+- **2026-12-08 22:28**：完成「高级预防性 SEO 与 GEO 审计」（产出 `Preventive_SEO_Audit_Report.md`）与「上线前搜索引擎 SEO 基础设施初始化 V5.0」改造：切换 `indexable: true`（等待部署授权）；消除全部 P0/P1/P2 问题（0 处漏标 `nofollow sponsored` 商业链接、0 处嵌套 `<a>`、修复 `sitemap.xml` 收录全部 258 页含 `/evidence/`、生成 `512×512 mark.png`、优化 18 项 Title/Desc、配置 Apache `.htaccess` + Cloudflare Pages `_headers` 双部署规则、预埋 4 平台验证环境变量钩子、构建 `audit:prelaunch` + `submit-indexnow.mjs --dry-run` 与全套 `reports/*`），并在 `usePagefind.ts` 修复中文复合词 WASM 偶发异常。`npm run verify` 与 `npm run indexnow:dry-run` 全部以退出码 `0` 通过。
